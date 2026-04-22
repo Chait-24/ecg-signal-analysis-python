@@ -71,14 +71,14 @@ python3 -m pip install -r requirements.txt
 python3 src/ecg_analysis.py
 
 ## Skills Demonstrated
-Python
-Biomedical signal processing
-ECG analysis
-Filtering and peak detection
-Heart rate estimation
-RR interval analysis
-Basic HRV feature extraction
-Time-series visualization
+- Python
+- Biomedical signal processing
+- ECG analysis
+- Filtering and peak detection
+- Heart rate estimation
+- RR interval analysis
+- Basic HRV feature extraction
+- Time-series visualization
 
 ## Notes
 This project uses a public ECG dataset from the MIT-BIH Arrhythmia Database for demonstration purposes.
