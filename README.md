@@ -34,6 +34,14 @@ Loads ECG data, filters the signal, detects R-peaks, estimates heart rate and sa
 
 
 ## Example Outputs
+
+- Detected peaks: 13
+- Average Heart Rate: 75.01 BPM
+- Mean RR Interval: 0.8062 s
+- SDNN: 0.0725 s
+- RMSSD: 0.1241 s
+
+
 ![Raw vs Filtered ECG](results/raw_vs_filtered_ecg.png)
 
 ![R-Peak Detection](results/r_peak_detection.png)
@@ -80,7 +88,10 @@ python3 src/ecg_analysis.py
 - Basic HRV feature extraction
 - Time-series visualization
 
+
 ## Notes
 This project uses a public ECG dataset from the MIT-BIH Arrhythmia Database for demonstration purposes.
 
 HRV metrics shown here are illustrative because they were computed from a short 10-sec ECG segment.
+
+Potential applications include wearable monitoring, stress analysis, fitness tracking and cardiovascular research.
