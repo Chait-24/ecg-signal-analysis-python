@@ -24,12 +24,12 @@ ecg-signal-analysis-python/
 └── results/
     ├── raw_vs_filtered_ecg.png
     ├── r_peak_detection.png
-    ├──heart_rate_trend.png
+    ├── heart_rate_trend.png
     └── rr_intervals.png
 
 ```
 ## Python File
-ecg_analysis.py
+`ecg_analysis.py`
 Loads ECG data, filters the signal, detects R-peaks, estimates heart rate and saves output plots.
 
 
@@ -83,4 +83,4 @@ Time-series visualization
 ## Notes
 This project uses a public ECG dataset from the MIT-BIH Arrhythmia Database for demonstration purposes.
 
-HRV values were computed from a short ECG segment for demonstration purposes.
+HRV metrics shown here are illustrative because they were computed from a short 10-sec ECG segment.
